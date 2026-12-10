@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/favoritos/favoritos.css">
+    <link rel="icon" type="image/png" href="assets/logo_aba_site/logo.png">
+    <title>Favoritos</title>
+</head>
+<body>
+    <main class="pagina-favoritos">
+
+        <a href="index.html" class="botao-voltar">
+            <span class="material-symbols-outlined">arrow_back</span>
+            Voltar
+        </a>
+
+        <header class="cabecalho-favoritos">
+            <div class="icone-favoritos">
+                <span class="material-symbols-outlined">favorite</span>
+            </div>
+
+            <div>
+                <h1>Meus Favoritos</h1>
+
+                <p class="descricao-favoritos">
+                    Aqui ficam todos os Digimons que você marcou como favoritos.
+                </p>
+            </div>
+        </header>
+
+        <section class="conteudo-favoritos">
+
+            <div id="mensagem-vazia" class="mensagem-vazia" hidden>
+                <span class="material-symbols-outlined">favorite_border</span>
+
+                <h2>Nenhum favorito ainda</h2>
+
+                <p>
+                    Explore o catálogo e adicione seus Digimons preferidos!
+                </p>
+
+                <a class="btn-explorar" href="index.html">
+                    <span class="material-symbols-outlined">explore</span>
+                    Explorar Digimons
+                </a>
+            </div>
+
+            <div id="cards-favoritos" class="cards-digimons"></div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="./js/favoritos/favoritos.js"></script>
+</body>
+</html>

@@ -458,3 +458,26 @@
 .controles-ordenacao select:focus {
     border-color: var(--primaria);
 }
+
+.card-digimon {
+    position: relative;
+}
+
+.card-digimon .botao-favorito {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 5;
+    cursor: pointer;
+    color: #888;
+    font-size: 24px;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.card-digimon .botao-favorito.favoritado {
+    color: #ff4057;
+}
+
+.card-digimon .botao-favorito:hover {
+    transform: scale(1.15);
+}

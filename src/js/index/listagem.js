@@ -1,3 +1,5 @@
+import {verificarFavorito,alternarFavorito} from "../favoritos/gerenciador.js";
+
 const campoBusca = document.querySelector(".content-busca input");
 const botaoBusca = document.querySelector(".content-busca button");
 const listaCards = document.querySelector(".cards-digimons:not(#cards-surpresa)");
@@ -546,8 +548,53 @@ function renderizarCards(resultados) {
 
         if (listaCards) {
             const favorito = document.createElement("span");
-            favorito.classList.add("material-symbols-outlined");
-            favorito.textContent = "favorite";
+                    
+            favorito.classList.add("material-symbols-outlined", "botao-favorito");
+            favorito.textContent = verificarFavorito(digimon.id)
+                ? "favorite"
+                : "favorite_border";
+                    
+            favorito.setAttribute("role", "button");
+            favorito.setAttribute("tabindex", "0");
+                    
+            favorito.setAttribute(
+                "aria-label",
+                verificarFavorito(digimon.id)
+                    ? "Remover dos favoritos"
+                    : "Adicionar aos favoritos"
+            );
+            
+            if (verificarFavorito(digimon.id)) {
+                favorito.classList.add("favoritado");
+            }
+            
+            function clicarFavorito(evento) {
+                evento.preventDefault();
+                evento.stopPropagation();
+            
+                const adicionado = alternarFavorito(digimon);
+            
+                favorito.textContent = adicionado
+                    ? "favorite"
+                    : "favorite_border";
+            
+                favorito.classList.toggle("favoritado", adicionado);
+            
+                favorito.setAttribute(
+                    "aria-label",
+                    adicionado
+                        ? "Remover dos favoritos"
+                        : "Adicionar aos favoritos"
+                );
+            }
+            
+            favorito.addEventListener("click", clicarFavorito);
+            
+            favorito.addEventListener("keydown", evento => {
+                if (evento.key === "Enter" || evento.key === " ") {
+                    clicarFavorito(evento);
+                }
+            });
 
             const atributo = document.createElement("div");
             atributo.classList.add("atributo");
