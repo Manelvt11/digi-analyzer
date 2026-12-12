@@ -377,3 +377,56 @@
         height: 28px;
     }
 }
+
+@media (max-width: 900px) {
+    .card-destaque {
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .card-destaque > img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .info-destaque h3 {
+        font-size: 24px;
+    }
+
+    .habilidades {
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 700px) {
+    .content-destaque {
+        grid-template-rows: auto auto auto;
+    }
+
+    .card-destaque {
+        flex-direction: column;
+        height: auto;
+        min-height: 0;
+        padding: 20px 15px;
+        text-align: center;
+    }
+
+    .card-destaque > img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .info-destaque {
+        width: 100%;
+    }
+
+    .habilidades {
+        text-align: left;
+    }
+
+    .content-destaque > h1 {
+        grid-column: 1 / 4;
+        grid-row: 1;
+        margin-bottom: 5px;
+    }
+}

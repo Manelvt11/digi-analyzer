@@ -18,14 +18,26 @@
     </header>
 
     <main class="pagina-categorias">
+
       <section class="introducao-categorias">
-        <h2 id="titulo-categoria">Digimons</h2>
-        <p id="descricao-categoria">Confira os Digimons desta categoria.</p>
+          <h2 id="titulo-categoria">Digimons</h2>
+          <p id="descricao-categoria">Confira os Digimons desta categoria.</p>
       </section>
-
+      
+      <section class="content-busca" aria-label="Pesquisar Digimons">
+          <input
+              type="search"
+              placeholder="Pesquisar Digimon por nome ou ID..."
+              aria-label="Pesquisar Digimon por nome ou ID"
+          />
+      
+          <button type="button" aria-label="Pesquisar">
+              <span class="material-symbols-outlined">search</span>
+          </button>
+      </section>
+      
       <section class="lista-categorias" aria-label="Lista de Digimons">
-
-    </section>
+      </section>
 
       <p id="mensagem-vazia" style="display: none">
         Nenhum Digimon encontrado nesta categoria.

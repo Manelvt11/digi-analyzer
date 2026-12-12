@@ -14,26 +14,21 @@
 
     .lista-categorias {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
+        gap: 18px;
     }
 
     .lista-categorias .card-digimon {
-        min-width: 0;
-        min-height: 240px;
-        padding: 16px;
+        min-height: 250px;
+        padding: 18px;
     }
 
     .lista-categorias .card-digimon img {
-        width: 125px;
-        height: 125px;
+        width: 135px;
+        height: 135px;
     }
 
     .lista-categorias .card-digimon .nome-digimon {
         font-size: 19px;
-    }
-
-    .lista-categorias .card-digimon .atributo {
-        font-size: 12px;
     }
 }
 
@@ -80,33 +75,30 @@
     }
 
     .lista-categorias .card-digimon {
-        min-height: 215px;
+        min-height: 220px;
         padding: 12px;
         border-radius: 12px;
     }
 
     .lista-categorias .card-digimon .id-digimon {
-        align-self: flex-start;
         margin-bottom: 5px;
         font-size: 11px;
     }
 
     .lista-categorias .card-digimon img {
-        width: 100px;
-        height: 100px;
+        width: 105px;
+        height: 105px;
         margin: 8px auto;
     }
 
     .lista-categorias .card-digimon .nome-digimon {
         margin: 8px 0;
         font-size: 16px;
-        overflow-wrap: anywhere;
     }
 
     .lista-categorias .card-digimon .atributo {
         padding: 6px;
         font-size: 11px;
-        overflow-wrap: anywhere;
     }
 
     #mensagem-vazia {
@@ -176,7 +168,7 @@
     }
 
     .lista-categorias .card-digimon {
-        min-height: 195px;
+        min-height: 200px;
         padding: 9px;
     }
 
@@ -214,7 +206,7 @@
     }
 
     .lista-categorias .card-digimon {
-        min-height: 200px;
+        min-height: 210px;
     }
 
     .lista-categorias .card-digimon img {
@@ -224,5 +216,82 @@
 
     .lista-categorias .card-digimon .nome-digimon {
         font-size: 16px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .content-busca {
+        min-height: 65px;
+        margin: 20px 0;
+        padding: 9px;
+    }
+
+    .content-busca input {
+        width: calc(100% - 48px);
+        height: 44px;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .content-busca button {
+        width: 48px;
+        height: 44px;
+    }
+
+    .controles-ordenacao {
+        margin: 20px 0;
+        padding: 15px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 13px;
+    }
+
+    .controles-ordenacao label {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    .controles-ordenacao select {
+        width: 100%;
+        min-width: 0;
+        height: 42px;
+        font-size: 13px;
+    }
+
+    .paginacao-digimons {
+        gap: 10px;
+        margin: 25px 0;
+    }
+
+    .paginacao-digimons button {
+        min-width: 0;
+        flex: 1;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .paginacao-digimons span {
+        width: 100%;
+        order: -1;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 400px) {
+    .content-busca input {
+        font-size: 12px;
+    }
+
+    .controles-ordenacao {
+        padding: 12px;
+    }
+
+    .paginacao-digimons {
+        gap: 8px;
+    }
+
+    .paginacao-digimons button {
+        font-size: 12px;
     }
 }

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/perfil/perfil.css">
+    <link rel="icon" type="image/png" href="assets/logo_aba_site/logo.png">
+    <title>Perfil</title>
+</head>
+<body>
+
+    <main class="pagina-perfil">
+
+        <a href="index.html" class="botao-voltar">
+            <span class="material-symbols-outlined">arrow_back</span>
+            Voltar
+        </a>
+
+        <header class="cabecalho-perfil">
+            <div class="icone-perfil">
+                <span class="material-symbols-outlined">person</span>
+            </div>
+
+            <div>
+                <h1>Meu Perfil</h1>
+                <p>Suas informações no Digi-Analyzer</p>
+            </div>
+        </header>
+
+        <section class="cartao-perfil">
+            <div class="avatar-perfil">
+                <span class="material-symbols-outlined">person</span>
+            </div>
+
+            <div class="informacoes-perfil">
+                <h2 id="nome-usuario">Treinador Digimon</h2>
+                <p id="descricao-usuario">
+                    Explorando o Mundo Digital!
+                </p>
+            </div>
+
+            <button id="botao-editar" class="botao-editar">
+                <span class="material-symbols-outlined">edit</span>
+                Editar perfil
+            </button>
+        </section>
+
+        <section class="estatisticas-perfil">
+            <h2>Minha jornada</h2>
+
+            <div class="cards-estatisticas">
+                <div class="card-estatistica">
+                    <span class="material-symbols-outlined">favorite</span>
+                    <strong id="total-favoritos">0</strong>
+                    <p>Favoritos</p>
+                </div>
+
+                <div class="card-estatistica">
+                    <span class="material-symbols-outlined">explore</span>
+                    <strong id="total-explorados">0</strong>
+                    <p>Digimons explorados</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="acoes-perfil">
+            <h2>Atalhos</h2>
+
+            <a href="favoritos.html" class="acao-perfil">
+                <span class="material-symbols-outlined">favorite</span>
+                <span>Meus favoritos</span>
+                <span class="material-symbols-outlined seta">chevron_right</span>
+            </a>
+
+            <a href="index.html" class="acao-perfil">
+                <span class="material-symbols-outlined">search</span>
+                <span>Explorar Digimons</span>
+                <span class="material-symbols-outlined seta">chevron_right</span>
+            </a>
+        </section>
+
+    </main>
+
+    <script type="module" src="./js/perfil/perfil.js"></script>
+</body>
+</html>

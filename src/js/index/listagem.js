@@ -207,8 +207,39 @@ async function pesquisarDigimons(pagina = 0) {
                 throw new Error("Digimon não encontrado.");
             }
 
-            resultados = [await resposta.json()];
-            totalPaginas = 1;
+        const digimon = await resposta.json();
+                
+        const nivelCompativel =
+            !listaDigimonsCategoria ||
+            nivelSelecionado === "todos" ||
+            digimon.levels?.some(
+                item => item.level === niveisAPI[nivelSelecionado]
+            );
+        
+        const tipoCompativel =
+            !tipoSelecionado ||
+            digimon.types?.some(item =>
+                item.type?.trim().toLowerCase() ===
+                tipoSelecionado.trim().toLowerCase()
+            );
+        
+        const atributoCompativel =
+            !atributoSelecionado ||
+            digimon.attributes?.some(item =>
+                item.attribute?.trim().toLowerCase() ===
+                atributoSelecionado.trim().toLowerCase()
+            );
+        
+        if (!nivelCompativel || !tipoCompativel || !atributoCompativel) {
+            resultados = [];
+        } else {
+            resultados = [{
+                ...digimon,
+                detalhes: digimon
+            }];
+        }
+        
+        totalPaginas = 1;
 
         } else {
             const consultaBase = new URLSearchParams({

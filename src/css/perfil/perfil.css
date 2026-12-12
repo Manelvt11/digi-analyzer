@@ -1,0 +1,251 @@
+.pagina-perfil {
+    width: min(1100px, 92%);
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 35px 0 80px;
+}
+
+.botao-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: var(--fundo-secundario);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    color: var(--texto);
+    transition: 0.2s;
+}
+
+.botao-voltar:hover {
+    color: var(--primaria);
+    border-color: var(--primaria);
+    transform: translateX(-3px);
+}
+
+.cabecalho-perfil {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 45px 0 35px;
+}
+
+.icone-perfil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    background: rgba(108, 99, 255, 0.15);
+    border: 1px solid rgba(108, 99, 255, 0.3);
+    border-radius: 18px;
+}
+
+.icone-perfil span {
+    color: var(--primaria);
+    font-size: 34px;
+}
+
+.cabecalho-perfil h1 {
+    font-size: 32px;
+    margin-bottom: 7px;
+}
+
+.cabecalho-perfil p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+}
+
+.cartao-perfil {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+}
+
+.avatar-perfil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 90px;
+    height: 90px;
+    background: var(--fundo-secundario);
+    border: 2px solid var(--primaria);
+    border-radius: 50%;
+}
+
+.avatar-perfil span {
+    color: var(--primaria);
+    font-size: 48px;
+}
+
+.informacoes-perfil {
+    flex: 1;
+}
+
+.informacoes-perfil h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.informacoes-perfil p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+}
+
+.botao-editar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    background: var(--primaria);
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.botao-editar:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.estatisticas-perfil {
+    margin-top: 40px;
+}
+
+.estatisticas-perfil h2,
+.acoes-perfil h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.cards-estatisticas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card-estatistica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 25px;
+    background: var(--fundo-secundario);
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+    transition: 0.2s;
+}
+
+.card-estatistica:hover {
+    border-color: var(--primaria);
+    transform: translateY(-3px);
+}
+
+.card-estatistica > span {
+    color: var(--primaria);
+    font-size: 30px;
+}
+
+.card-estatistica strong {
+    font-size: 27px;
+}
+
+.card-estatistica p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+.acoes-perfil {
+    margin-top: 40px;
+}
+
+.acao-perfil {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 12px;
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.acao-perfil:hover {
+    background: var(--card-hover);
+    border-color: var(--primaria);
+}
+
+.acao-perfil > span:first-child {
+    color: var(--primaria);
+    font-size: 25px;
+}
+
+.acao-perfil .seta {
+    margin-left: auto;
+    color: var(--texto-secundario);
+}
+
+@media (max-width: 650px) {
+    .pagina-perfil {
+        padding-top: 22px;
+    }
+
+    .cabecalho-perfil {
+        margin: 35px 0 25px;
+    }
+
+    .cabecalho-perfil h1 {
+        font-size: 26px;
+    }
+
+    .icone-perfil {
+        width: 55px;
+        height: 55px;
+    }
+
+    .cartao-perfil {
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+
+    .avatar-perfil {
+        min-width: 70px;
+        height: 70px;
+    }
+
+    .avatar-perfil span {
+        font-size: 38px;
+    }
+
+    .informacoes-perfil h2 {
+        font-size: 19px;
+    }
+
+    .botao-editar {
+        width: 100%;
+    }
+
+    .cards-estatisticas {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .card-estatistica {
+        padding: 18px 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .cards-estatisticas {
+        grid-template-columns: 1fr;
+    }
+}

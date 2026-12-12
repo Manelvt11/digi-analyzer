@@ -1,0 +1,178 @@
+@media (max-width: 900px) {
+    .pagina-surpreenda {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .cabecalho-surpreenda {
+        padding: 0 25px;
+    }
+
+    .cards-digimons#cards-surpresa {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon {
+        padding: 15px;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecalho-surpreenda {
+        min-height: 60px;
+        padding: 0 15px;
+        gap: 12px;
+    }
+
+    .cabecalho-surpreenda a {
+        width: 35px;
+        height: 35px;
+        font-size: 25px;
+    }
+
+    .cabecalho-surpreenda h1 {
+        font-size: 19px;
+    }
+
+    .pagina-surpreenda {
+        width: 92%;
+        margin: 25px auto;
+        padding-bottom: 30px;
+    }
+
+    .introducao-surpreenda {
+        padding: 30px 18px;
+        margin-bottom: 30px;
+        gap: 12px;
+    }
+
+    .introducao-surpreenda h2 {
+        font-size: 25px;
+    }
+
+    .introducao-surpreenda p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .introducao-surpreenda button {
+        width: 100%;
+        max-width: 280px;
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+
+    .titulo-secao-surpresa {
+        margin-bottom: 18px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .titulo-secao-surpresa h2 {
+        font-size: 21px;
+    }
+
+    .titulo-secao-surpresa span {
+        font-size: 12px;
+    }
+
+    .cards-digimons#cards-surpresa {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon {
+        padding: 12px;
+        gap: 8px;
+        border-radius: 10px;
+    }
+
+    .cards-digimons#cards-surpresa .id-digimon {
+        font-size: 11px;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon img {
+        height: 115px;
+    }
+
+    .cards-digimons#cards-surpresa .nome-digimon {
+        font-size: 15px;
+    }
+
+    #estado-carregamento,
+    #mensagem-erro {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 400px) {
+    .cabecalho-surpreenda {
+        padding: 0 10px;
+        gap: 8px;
+    }
+
+    .cabecalho-surpreenda h1 {
+        font-size: 17px;
+    }
+
+    .pagina-surpreenda {
+        width: 94%;
+        margin-top: 20px;
+    }
+
+    .introducao-surpreenda {
+        padding: 25px 14px;
+    }
+
+    .introducao-surpreenda h2 {
+        font-size: 22px;
+    }
+
+    .introducao-surpreenda p {
+        font-size: 13px;
+    }
+
+    .titulo-secao-surpresa h2 {
+        font-size: 19px;
+    }
+
+    .cards-digimons#cards-surpresa {
+        gap: 10px;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon {
+        padding: 9px;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon img {
+        height: 95px;
+    }
+
+    .cards-digimons#cards-surpresa .nome-digimon {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 320px) {
+    .cards-digimons#cards-surpresa {
+        grid-template-columns: 1fr;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon {
+        padding: 15px;
+    }
+
+    .cards-digimons#cards-surpresa .card-digimon img {
+        height: 130px;
+    }
+
+    .cards-digimons#cards-surpresa .nome-digimon {
+        font-size: 16px;
+    }
+}
